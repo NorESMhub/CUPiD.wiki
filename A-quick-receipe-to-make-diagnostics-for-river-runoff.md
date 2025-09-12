@@ -1,13 +1,12 @@
 ## Preparation
 Prepare folders and files
 ```bash
-$ mkdir -p ~/diagnostics/CUPid-src/examples/key_metrics
-$ cd ~/diagnostics/CUPiD-src/examples/key_metrics
+$ mkdir -p ~/diagnostics && cd ~/diagnostics
+$ git clone git@github.com:NorESMhub/CUPiD.git CUPiD-src
+$ cd CUPiD-src/examples/key_metrics
 $ case_name=n1850.ne16_tn14.noresm3_0_beta02-run2_yr001.20250829
-$ cp /diagnostics/CUPiD-src/examples/key_metrics/config_noresm.yml config_${case_name}.yml
+$ cp config_noresm.yml config_${case_name}.yml
 
-$ mkdir -p 
-git clone git@github.com:NorESMhub/CUPiD.git CUPiD-src
 ```
 
 ## Configuration
