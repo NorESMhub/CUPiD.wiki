@@ -39,7 +39,7 @@ $ mv _build $html_root/$case_name
 ## Browse the results
 You should be able to find the web interface at:
 
-https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD/$USER/n1850.ne16_tn14.noresm3_0_beta02-run2_yr001.20250829/html/rof/global_discharge_ocean_compare_obs.html
+https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD
 
 This is [my example.](https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD/yanchun/n1850.ne16_tn14.noresm3_0_beta02-run2_yr001.20250829/html/rof/global_discharge_ocean_compare_obs.html)
 
