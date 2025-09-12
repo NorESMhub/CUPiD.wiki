@@ -5,6 +5,9 @@ $ mkdir -p ~/diagnostics/CUPid-src/examples/key_metrics
 $ cd ~/diagnostics/CUPiD-src/examples/key_metrics
 $ case_name=n1850.ne16_tn14.noresm3_0_beta02-run2_yr001.20250829
 $ cp /diagnostics/CUPiD-src/examples/key_metrics/config_noresm.yml config_${case_name}.yml
+
+$ mkdir -p 
+git clone git@github.com:NorESMhub/CUPiD.git CUPiD-src
 ```
 
 ## Configuration
