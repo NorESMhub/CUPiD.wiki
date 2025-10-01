@@ -2,4 +2,5 @@ Welcome to the CUPiD wiki!
 
 Recipes:
 
-[River runoff diagnostics](https://github.com/NorESMhub/CUPiD/wiki/A-quick-receipe-to-make-diagnostics-for-river-runoff)
+[Run-CUPiD-as-command-line](https://github.com/NorESMhub/CUPiD/wiki/Run-CUPiD-as-command-line)
+
