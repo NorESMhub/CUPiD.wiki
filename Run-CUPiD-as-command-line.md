@@ -21,7 +21,5 @@ For example,
 
 Note, the land diagnostics may not work due to unsupported grid/SE configurations.
 
-The outcome webpage will be generated under:
+The webpage of diagnostics will be generated under:
 [https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD](https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD)
-
-Sample output, click [here](https://ns2345k.web.sigma2.no/datalake/diagnostics/CUPiD/yanchun/)
