@@ -28,7 +28,7 @@ For example,
 -i1 /nird/datalake/NS9560K/noresm3/cases -i2 /nird/datalake/NS9560K/noresm3/cases
 ```
 
-Notes:
+**Notes:**
 * `-m all` will invoke diagnostics for all components; 
 * `-m lnd` may not support some resolutions (e.g., 2-deg land);
 * `-m glc` will invoke a diagnostic for the land ice (land ice output is not always available)
